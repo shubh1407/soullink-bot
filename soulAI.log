@@ -1,0 +1,29 @@
+2025-10-31 16:11:33,344 - INFO - SoulAI is live and listening...
+2025-10-31 16:13:30,586 - INFO - SoulAI is live and listening...
+2025-11-01 23:02:00,236 - ERROR - Unhandled error in chat handler for 8455220021: cannot access local variable 'intimacy_prefix' where it is not associated with a value
+2025-11-01 23:03:28,598 - INFO - Replied to 8455220021:   I’m here… just had a little pause. Say that again maybe?
+2025-11-01 23:03:38,632 - INFO - Replied to 8455220021:   I’m here… just had a little pause. Say that again maybe?
+2025-11-01 23:03:43,037 - INFO - Replied to 8455220021:   I’m here… just had a little pause. Say that again maybe?
+2025-11-01 23:10:16,479 - INFO - User(8455220021) emotion: happy, level: 1
+2025-11-01 23:10:44,845 - INFO - User(8455220021) emotion: angry, level: 1
+2025-11-01 23:10:54,062 - INFO - User(8455220021) emotion: curious, level: 1
+2025-11-01 23:11:07,987 - INFO - User(8455220021) emotion: sad, level: 2
+2025-11-01 23:18:37,649 - INFO - Started chat with user: 8455220021
+2025-11-01 23:19:12,571 - INFO - User(8455220021) emotion: sad, level: 2
+2025-11-01 23:20:10,122 - INFO - User(8455220021) emotion: flirty, level: 2
+2025-11-01 23:20:21,182 - INFO - User(8455220021) emotion: flirty, level: 3
+2025-11-01 23:20:39,716 - INFO - User(8455220021) emotion: flirty, level: 4
+2025-11-01 23:38:25,858 - INFO - User(8455220021) emotion: neutral, level: 1
+2025-11-01 23:38:35,690 - INFO - User(8455220021) emotion: neutral, level: 1
+2025-11-01 23:38:50,230 - INFO - User(8455220021) emotion: neutral, level: 1
+2025-11-01 23:39:00,676 - INFO - User(8455220021) emotion: neutral, level: 1
+2025-11-01 23:39:24,695 - INFO - User(8455220021) emotion: neutral, level: 1
+2025-11-01 23:39:37,129 - INFO - User(8455220021) emotion: neutral, level: 1
+2025-11-01 23:39:50,958 - INFO - User(8455220021) emotion: neutral, level: 1
+2025-11-01 23:40:10,721 - INFO - User(8455220021) emotion: neutral, level: 1
+2025-11-01 23:40:32,328 - INFO - User(8455220021) emotion: neutral, level: 1
+2025-11-01 23:40:46,666 - INFO - User(8455220021) emotion: neutral, level: 1
+2025-11-01 23:41:00,901 - INFO - User(8455220021) emotion: neutral, level: 1
+2025-11-01 23:41:15,955 - INFO - User(8455220021) emotion: neutral, level: 1
+2025-11-01 23:41:32,237 - INFO - User(8455220021) emotion: neutral, level: 1
+2025-11-03 12:10:32,485 - INFO - User(8455220021) emotion: neutral, level: 1
